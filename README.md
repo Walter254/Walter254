@@ -41,11 +41,11 @@ Computer Engineering graduate from Tufts University with a passion for building 
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Ether Mac 0.4.30](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.30) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
-2. 🚀 Published release [Ether Mac 0.4.29](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.29) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
-3. 🚀 Published release [Ether Mac 0.4.28](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.28) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
-4. 🚀 Published release [Ether Mac 0.4.27](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.27) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
-5. 🚀 Published release [Ether Mac 0.4.26](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.26) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
+1. 🚀 Published release [Ether Mac 0.4.31](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.31) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
+2. 🚀 Published release [Ether Mac 0.4.30](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.30) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
+3. 🚀 Published release [Ether Mac 0.4.29](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.29) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
+4. 🚀 Published release [Ether Mac 0.4.28](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.28) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
+5. 🚀 Published release [Ether Mac 0.4.27](https://github.com/ether-ai-app/ether-mac-beta/releases/tag/v0.4.27) in [ether-ai-app/ether-mac-beta](https://github.com/ether-ai-app/ether-mac-beta)
 
 <!--END_SECTION:activity-->
 
